@@ -2,7 +2,9 @@
 
 Play Geometry Dash on iOS with a Bluetooth controller (DualShock 4, DualSense, Xbox, etc.).
 
-Any face button, bumper, or trigger acts as a tap. Built for GD 2.208, but it uses no hardcoded offsets, so it should survive updates.
+> **Experimental / untested:** This project has not been tested on a device yet. Controller support and overall functionality are currently unconfirmed. Use at your own risk, and feedback from testing is welcome.
+
+Any face button, bumper, or trigger is intended to act as a tap. Built for GD 2.208, but it uses no hardcoded offsets, so it may be more resilient to updates.
 
 ## Install
 1. Go to the Actions tab and open the latest run.
@@ -10,6 +12,8 @@ Any face button, bumper, or trigger acts as a tap. Built for GD 2.208, but it us
 3. In LiveContainer, import `GDController.dylib` in the Tweaks tab.
 4. Enable it for Geometry Dash and launch.
 5. Pair your controller in iOS Bluetooth settings first.
+
+**Note:** These install steps are provided for testing; successful installation or operation has not yet been verified.
 
 ## Notes
 - Menus still need the touchscreen.
